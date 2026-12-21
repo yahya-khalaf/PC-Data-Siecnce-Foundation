@@ -1,15 +1,17 @@
 # Data Science Foundation Course - Hands-On Activities
 
+![Python](https://img.shields.io/badge/Python-3-blue) ![Jupyter](https://img.shields.io/badge/Jupyter-notebooks-F37626)
+
 Welcome to the **Data Science Foundation Course - Hands-On Activities** repository! This repository contains the hands-on activities and practical exercises I developed as part of the **Data Science Foundation Course**. These activities are designed to complement the theoretical content of the course and provide learners with practical experience in key data science concepts.
 
 ---
 
-## **About the Course**
+## About the Course
 The **Data Science Foundation Course** is designed to introduce learners to the fundamental concepts of data science, including machine learning, data analytics, visualization, and data governance. My role in this course was to create **hands-on activities** that reinforce the theoretical concepts and help learners apply their knowledge in real-world scenarios.
 
 ---
 
-## **Repository Structure**
+## Repository Structure
 The repository is organized into folders based on the course modules and topics. Each folder contains Jupyter notebooks, datasets, and additional resources for the hands-on activities. Here’s an overview of the structure:
 
 ```
@@ -43,7 +45,7 @@ The repository is organized into folders based on the course modules and topics.
 
 ---
 
-## **Topics Covered**
+## Topics Covered
 The hands-on activities cover a wide range of topics, including:
 1. **Machine Learning Basics**: Introduction to machine learning, artificial intelligence, and neural networks.
 2. **Big Data vs. Traditional Data**: Understanding the differences and challenges of big data.
@@ -56,17 +58,17 @@ The hands-on activities cover a wide range of topics, including:
 
 ---
 
-## **Getting Started**
+## Getting Started
 To get started with the hands-on activities, follow these steps:
 
-### **1. Clone the Repository**
+### 1. Clone the Repository
 Clone this repository to your local machine using the following command:
 ```bash
 git clone https://github.com/yahya-khalaf/data-science-foundation-hands-on.git
 cd data-science-foundation-hands-on
 ```
 
-### **2. Launch Jupyter Notebook**
+### 2. Launch Jupyter Notebook
 Start Jupyter Notebook to access the hands-on activities:
 ```bash
 jupyter notebook
@@ -76,7 +78,7 @@ Navigate to the desired topic folder and open the corresponding `.ipynb` file to
 
 ---
 
-## **How to Use the Materials**
+## How to Use the Materials
 - Each folder corresponds to a specific topic in the course.  
 - Inside each folder, you’ll find:
   - **Jupyter Notebooks**: Hands-on activities with explanations and code examples.
@@ -85,20 +87,21 @@ Navigate to the desired topic folder and open the corresponding `.ipynb` file to
 
 ---
 
-## **Contributing**
+## Contributing
 If you’d like to contribute to this repository (e.g., by fixing issues, adding new activities, or improving documentation), feel free to open a **pull request**. Your contributions are welcome!
 
 ---
 
-## **Acknowledgements**
+## Acknowledgements
 Special thanks to the course instructors and contributors who helped create and refine these materials. Your efforts have made this course possible!
 
 ---
 
-## **Contact**
+## Contact
 For questions or feedback, feel free to reach out:
-- **Email**: [yahya.khalaf54@gmail.com]
-- **LinkedIn**: [https://www.linkedin.com/in/yahya-khalaf54/]
+- **Email**: [yahya.khalaf54@gmail.com](mailto:yahya.khalaf54@gmail.com)
+- **LinkedIn**: [yahya-khalaf54](https://www.linkedin.com/in/yahya-khalaf54/)
+- **Website**: [yahya.alariny.org](https://yahya.alariny.org/)
 
 ---
 
